@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Render outputs & temporary logs
+output/
+*.mp4
+*.mov
+*.mkv
+*.log
+*_qa.png
+demo_*.png
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local private/copyrighted user media inside skill assets
+skills/*/assets/*.mp3
+skills/*/assets/*.wav
+skills/*/assets/*.m4a
+skills/*/assets/*.png
+skills/*/assets/*.jpg
+skills/*/assets/*.jpeg
+skills/*/assets/*.webp
+!skills/*/assets/README.md

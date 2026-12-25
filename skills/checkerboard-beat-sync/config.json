@@ -1,0 +1,36 @@
+{
+  "inputs": {
+    "pose_a": "",
+    "pose_b": "",
+    "audio": "",
+    "auto_cutout": true,
+    "cutout_tolerance": 36,
+    "mirror_b": false
+  },
+  "output": {
+    "ratio": "1:1",
+    "crf": 16,
+    "preset": "fast"
+  },
+  "style": {
+    "theme": "classic-red",
+    "pattern": "checkerboard",
+    "custom_colors": null
+  },
+  "layout": {
+    "pose_a_scale": 1.0,
+    "pose_b_scale": 1.0,
+    "pose_a_y_offset": 0.0,
+    "pose_b_y_offset": 0.0,
+    "ghost_scale": 1.36,
+    "ghost_opacity": 0.40
+  },
+  "motion": {
+    "blur_strength": 1.0,
+    "star_speed_a_deg": 2.25,
+    "star_speed_b_deg": -1.15,
+    "enable_intro": true,
+    "enable_glitch": true,
+    "enable_outro": true
+  }
+}
